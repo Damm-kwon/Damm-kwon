@@ -87,7 +87,6 @@ ${baris}
 <path d="M95 335h40v35H95z" fill="#e76f51"/><path d="M135 342q18 8 0 20" fill="none" stroke="#e76f51" stroke-width="6"/>
 ${s.malam ? '<path d="M250 300l-45 70h120z" fill="#ffe9a3" opacity=".25"/>' : ''}
 <path d="M225 370h50M250 370v-55" stroke="#222" stroke-width="7"/><path d="M225 318q25-42 50 0z" fill="#2a9d8f"/>
-${teks(50, 430, `${KOTA}: ${s.nama}. Diperbarui ${format(sekarang, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })} WIB`, s.malam ? '#fff' : '#222')}
 </svg>`;
 }
 
