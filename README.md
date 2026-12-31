@@ -1,10 +1,6 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=282828&height=200&section=header&text=DAMM-KWON&fontSize=55&fontColor=ebdbb2&fontAlignY=38&desc=BUILDING%20%7C%20LEARNING%20%7C%20CREATING&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FABD2F&center=true&vCenter=true&width=600&lines=JavaScript+Developer;C+Programmer;Python+Programmer;Linux+Enthusiast;Open+Source+Explorer" />
-
-<br/>
+<a href="https://github.com/Damm-kwon?tab=repositories">
+  <img src="./scene.svg" width="100%" alt="Meja kerja Damm: jendela sesuai waktu Lhokseumawe dan monitor berisi commit terbaru">
+</a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-282828?style=flat-square&logo=github&logoColor=ebdbb2)](https://github.com/Damm-kwon)
 [![Profile Views](https://komarev.com/ghpvc/?username=Damm-kwon&style=flat-square&color=d79921&label=PROFILE+VIEWS)](https://github.com/Damm-kwon)
