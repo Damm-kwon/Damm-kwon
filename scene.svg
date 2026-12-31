@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="ui-monospace,Consolas,monospace">
+<style>
+.kedip{animation:k 2.4s infinite}@keyframes k{50%{opacity:.2}}
+.awan{animation:a 18s ease-in-out infinite alternate}@keyframes a{to{transform:translateX(100px)}}
+.kursor{animation:k 1s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a9bdc"/><stop offset="1" stop-color="#bde6ff"/></linearGradient>
+<clipPath id="kaca"><rect x="50" y="60" width="250" height="200"/></clipPath></defs>
+<rect width="800" height="450" rx="14" fill="#d5c8b5"/>
+<g clip-path="url(#kaca)"><rect x="50" y="60" width="250" height="200" fill="url(#langit)"/>
+<circle cx="180" cy="100" r="24" fill="#fff3a0"/><g class="awan" fill="#fff" opacity=".85"><ellipse cx="110" cy="120" rx="34" ry="13"/><ellipse cx="132" cy="110" rx="22" ry="15"/></g>
+<path d="M50 260V225q50-35 100-8t80-12 70 15v40z" fill="#3f7d4e"/></g>
+<path d="M50 60h250v200H50zM175 60v200M50 160h250" fill="none" stroke="#6b4f3a" stroke-width="9"/>
+<rect x="38" y="262" width="274" height="12" fill="#6b4f3a"/>
+<rect y="370" width="800" height="22" fill="#8a5a3b"/>
+<path d="M40 392h18v58H40zM742 392h18v58h-18z" fill="#6e452c"/>
+<rect x="335" y="55" width="430" height="265" rx="10" fill="#1b1f24"/>
+<rect x="347" y="67" width="406" height="241" fill="#0d1117"/>
+<text x="362" y="92" fill="#79c0ff" font-size="13">$ git log --since=&quot;7 days ago&quot;</text>
+<text x="362" y="128" fill="#e6edf3" font-size="13">tambahan</text><text x="362" y="142" fill="#7ee787" font-size="11">29 Des  Simple-turn-based-rpg</text><text x="362" y="162" fill="#e6edf3" font-size="13">GUI-version</text><text x="362" y="176" fill="#7ee787" font-size="11">29 Des  Simple-turn-based-rpg</text><text x="362" y="196" fill="#e6edf3" font-size="13">fix bug</text><text x="362" y="210" fill="#7ee787" font-size="11">28 Des  Simple-turn-based-rpg</text><text x="362" y="230" fill="#e6edf3" font-size="13">add armor and perfect block</text><text x="362" y="244" fill="#7ee787" font-size="11">28 Des  Simple-turn-based-rpg</text><text x="362" y="264" fill="#e6edf3" font-size="13">add block option</text><text x="362" y="278" fill="#7ee787" font-size="11">28 Des  Simple-turn-based-rpg</text>
+<rect class="kursor" x="362" y="290" width="8" height="12" fill="#e6edf3"/>
+<path d="M530 320h40l8 42h-56z" fill="#2d333b"/><rect x="490" y="360" width="120" height="10" rx="4" fill="#2d333b"/>
+<rect x="385" y="375" width="190" height="12" rx="3" fill="#d0d7de"/>
+<path d="M95 335h40v35H95z" fill="#e76f51"/><path d="M135 342q18 8 0 20" fill="none" stroke="#e76f51" stroke-width="6"/>
+
+<path d="M225 370h50M250 370v-55" stroke="#222" stroke-width="7"/><path d="M225 318q25-42 50 0z" fill="#2a9d8f"/>
+<text x="50" y="430" fill="#222" font-size="13">Lhokseumawe: Siang. Diperbarui 31 Desember pukul 16.16 WIB</text>
+</svg>
