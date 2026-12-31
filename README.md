@@ -14,10 +14,6 @@
 ```yaml
 name: Damm
 username: Damm-kwon
-role: IT Student
-major: Information and Communication Technology
-study_program: Information Technology
-location: Indonesia
 
 programming_languages:
   - JavaScript
