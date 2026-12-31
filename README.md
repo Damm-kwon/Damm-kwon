@@ -1,5 +1,5 @@
 <a href="https://github.com/Damm-kwon?tab=repositories">
-  <img src="./scene.svg" width="100%" alt="Meja kerja Damm: jendela sesuai waktu Lhokseumawe dan monitor berisi commit terbaru">
+  <img src="./scene.svg?v=2" width="100%" alt="Meja kerja Damm: jendela sesuai waktu Lhokseumawe dan monitor berisi commit terbaru">
 </a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-282828?style=flat-square&logo=github&logoColor=ebdbb2)](https://github.com/Damm-kwon)
