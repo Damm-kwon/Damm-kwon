@@ -65,6 +65,7 @@ function gambar(commits, sekarang) {
 .kedip{animation:k 2.4s infinite}@keyframes k{50%{opacity:.2}}
 .awan{animation:a 18s ease-in-out infinite alternate}@keyframes a{to{transform:translateX(100px)}}
 .kursor{animation:k 1s steps(1) infinite}
+.uap{animation:u 2.5s ease-out infinite}@keyframes u{0%{opacity:0;transform:translateY(6px)}50%{opacity:.9}100%{opacity:0;transform:translateY(-10px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${s.atas}"/><stop offset="1" stop-color="${s.bawah}"/></linearGradient>
@@ -85,6 +86,7 @@ ${baris}
 <path d="M530 320h40l8 42h-56z" fill="#2d333b"/><rect x="490" y="360" width="120" height="10" rx="4" fill="#2d333b"/>
 <rect x="385" y="375" width="190" height="12" rx="3" fill="#d0d7de"/>
 <path d="M95 335h40v35H95z" fill="#e76f51"/><path d="M135 342q18 8 0 20" fill="none" stroke="#e76f51" stroke-width="6"/>
+<path d="M115 328q -8 -10 0 -20 t 0 -20" fill="none" stroke="#fff" stroke-width="3"/>
 ${s.malam ? '<path d="M250 300l-45 70h120z" fill="#ffe9a3" opacity=".25"/>' : ''}
 <path d="M225 370h50M250 370v-55" stroke="#222" stroke-width="7"/><path d="M225 318q25-42 50 0z" fill="#2a9d8f"/>
 </svg>`;
