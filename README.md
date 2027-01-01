@@ -1,144 +1,64 @@
-<a href="https://github.com/Damm-kwon?tab=repositories">
-  <img src="./scene.svg?v=4" width="100%" alt="Meja kerja Damm: jendela sesuai waktu Lhokseumawe dan monitor berisi commit terbaru">
-</a>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=damm-kwon"><img src="https://www.gitskins.com/api/section/hero?username=damm-kwon&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200359501%3Fu%3De9b9aafa23831281a29e0386c2d35c5970eb4341%26v%3D4" alt="damm-kwon hero visual" /></a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-282828?style=flat-square&logo=github&logoColor=ebdbb2)](https://github.com/Damm-kwon)
-[![Profile Views](https://komarev.com/ghpvc/?username=Damm-kwon&style=flat-square&color=d79921&label=PROFILE+VIEWS)](https://github.com/Damm-kwon)
+<p align="center"><b>damm-kwon</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-</div>
+<p align="center"><a href="https://github.com/damm-kwon">GitHub</a></p>
 
----
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-## `01` — About Me
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=damm-kwon&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200359501%3Fu%3De9b9aafa23831281a29e0386c2d35c5970eb4341%26v%3D4" alt="damm-kwon projects visual" />
+</p>
 
-```yaml
-name: Damm
-username: Damm-kwon
+- [Simple-turn-based-rpg](https://github.com/Damm-kwon/Simple-turn-based-rpg) · ★ 0
+- [Damm-kwon](https://github.com/Damm-kwon/Damm-kwon) · ★ 0 — Github profile
 
-programming_languages:
-  - JavaScript
-  - C
-  - Python
+</details>
 
-tools:
-  - GitHub
-  - Git
-  - Linux
-  - Omarchy
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-interests:
-  - Software Development
-  - Programming
-  - Linux & Open Source
-  - Technology
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=damm-kwon&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200359501%3Fu%3De9b9aafa23831281a29e0386c2d35c5970eb4341%26v%3D4" alt="damm-kwon stack visual" />
+</p>
 
-goal: "Continuously learning and building new things."
-```
+</details>
 
-**Currently exploring:** JavaScript, C, Python, and the world of software development.
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-## `02` — Programming Languages
+<b>2</b> public repositories, <b>0</b> stars, <b>25</b> contributions in the last year, a longest streak of <b>4</b> days and <b>0</b> followers.
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=damm-kwon&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200359501%3Fu%3De9b9aafa23831281a29e0386c2d35c5970eb4341%26v%3D4" alt="damm-kwon stats visual" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=js,c,python&theme=dark" />
+</details>
 
-</div>
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=damm-kwon&theme=neon" alt="damm-kwon contribution activity" />
+</p>
 
-## `03` — Tools & Environment
+</details>
 
-<div align="center">
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=github,git,linux&theme=dark" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=damm-kwon&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200359501%3Fu%3De9b9aafa23831281a29e0386c2d35c5970eb4341%26v%3D4" alt="damm-kwon social visual" />
+</p>
 
-<br/><br/>
+</details>
 
-<a href="https://omarchy.org/">
-  <img src="https://img.shields.io/badge/Omarchy-282828?style=for-the-badge&logo=linux&logoColor=fabd2f" />
-</a>
-
-</div>
-
----
-
-## `04` — Languages I Use
-
-<div align="center">
-
-| Language | Usage |
-|:---:|:---|
-| 🟨 JavaScript | Programming |
-| 🔵 C | Programming |
-| 🐍 Python | Programming |
-
-</div>
-
----
-
-## `05` — GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Damm-kwon&show_icons=true&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2&icon_color=fe8019&ring_color=d79921&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Damm-kwon&layout=compact&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2" />
-
-</div>
-
----
-
-## `06` — Contribution Streak
-
-<div align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Damm-kwon&hide_border=true&background=282828&ring=d79921&fire=fe8019&currStreakLabel=fabd2f&sideLabels=ebdbb2&currStreakNum=ebdbb2&sideNums=ebdbb2&dates=a89984" />
-
-</div>
-
----
-
-## `07` — Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Damm-kwon&bg_color=282828&color=ebdbb2&line=d79921&point=fe8019&area=true&area_color=504945&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## `08` — Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Damm-kwon?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_My_Repositories-d79921?style=for-the-badge&logo=github&logoColor=282828" />
-</a>
-
-</div>
-
----
-
-## `09` — Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Damm-kwon">
-  <img src="https://img.shields.io/badge/GitHub-282828?style=for-the-badge&logo=github&logoColor=ebdbb2" />
-</a>
-<a href="https://instagram.com/demmkyon">
-  <img src="https://img.shields.io/badge/Instagram-282828?style=for-the-badge&logo=instagram&logoColor=d3869b" />
-</a>
-<a href="https://discord.com/users/">
-  <img src="https://img.shields.io/badge/Discord-dumbs__-282828?style=for-the-badge&logo=discord&logoColor=8ec07c" />
-</a>
-
-<br/><br/>
-
-**"The best way to learn is to build something."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=282828&height=100&section=footer" width="100%" />
-
-</div>
+<p align="center"><sub>damm-kwon · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=damm-kwon">GitSkins</a></sub></p>
