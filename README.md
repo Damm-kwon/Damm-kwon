@@ -9,7 +9,7 @@
 
 ---
 
-## `01` — About Me
+## About Me
 
 ```yaml
 name: Damm
@@ -37,7 +37,7 @@ goal: "Continuously learning and building new things."
 
 **Currently exploring:** JavaScript, C, Python, and the world of software development.
 
-## `02` — Programming Languages
+## Programming Languages
 
 <div align="center">
 
@@ -47,7 +47,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `03` — Tools & Environment
+## Tools & Environment
 
 <div align="center">
 
@@ -63,7 +63,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `04` — Languages I Use
+## Languages I Use
 
 <div align="center">
 
@@ -77,7 +77,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `05` — GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -89,7 +89,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `06` — Contribution Streak
+## Contribution Streak
 
 <div align="center">
 
@@ -99,7 +99,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `07` — Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -109,7 +109,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `08` — Featured Projects
+## Featured Projects
 
 <div align="center">
 
@@ -121,7 +121,7 @@ goal: "Continuously learning and building new things."
 
 ---
 
-## `09` — Connect With Me
+## Connect With Me
 
 <div align="center">
 
