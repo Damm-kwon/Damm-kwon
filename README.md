@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile.svg" width="100%" alt="Profil GitHub Damm-kwon: Python developer, statistik, streak, dan proyek">
+  <img src="assets/profile.svg" width="100%" alt="Profil GitHub Damm-kwon: statistik, streak, dan proyek">
 </p>
 
 <p align="center">

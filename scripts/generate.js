@@ -83,11 +83,11 @@ function render(d) {
   let s = '';
 
   s += rect(38, 22, 440, 148) + `${art}` + dissolve();
-  s += pixelName(196, 68) + text(198, 120, 'Python developer', 12, TXT, 'font-weight="bold"');
+  s += pixelName(196, 80);
 
   s += rect(38, 182, 440, 114) + title(53, 199, 'about') + text(122, 199, 'git log --graph', 9, DIM);
   [[`HEAD -> main  working on ${d.repos[0]?.name ?? '-'}`, 'this week'], [`made ${d.total} contributions in the last year`, new Date().getFullYear()],
-   [`kept a ${longest} day streak going`, 'best'], ['init: Python developer', 'since 2025']].forEach(([msg, when], i) => {
+   [`kept a ${longest} day streak going`, 'best'], ['init: Damm-kwon', 'since 2025']].forEach(([msg, when], i) => {
     const y = 222 + i * 20;
     s += rect(55, y - 8, 8, 8, RED, 2) + text(74, y, msg, 11) + text(463, y, when, 9, DIM, 'text-anchor="end"');
   });
