@@ -77,11 +77,12 @@ function streaks(days) {
 }
 
 function render(d) {
-  const art = fs.readFileSync('assets/art.png').toString('base64');
+  const art = JSON.parse(fs.readFileSync('assets/art.json'))
+    .map(([x, y, c]) => `<rect x="${46 + x * 2.85}" y="${27 + y * 2.88}" width="2.4" height="2.4" fill="${c}"/>`).join('');
   const { current, longest } = streaks(d.days);
   let s = '';
 
-  s += rect(38, 22, 440, 148) + `<image x="46" y="27" width="136" height="138" href="data:image/png;base64,${art}"/>` + dissolve();
+  s += rect(38, 22, 440, 148) + `${art}` + dissolve();
   s += pixelName(196, 68) + text(198, 120, 'Python developer', 12, TXT, 'font-weight="bold"');
 
   s += rect(38, 182, 440, 114) + title(53, 199, 'about') + text(122, 199, 'git log --graph', 9, DIM);
