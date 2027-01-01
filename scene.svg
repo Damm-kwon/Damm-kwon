@@ -5,11 +5,11 @@
 .kursor{animation:k 1s steps(1) infinite}
 .uap{animation:u 2.5s ease-in-out infinite alternate}@keyframes u{from{opacity:.6;transform:translateY(2px)}to{opacity:1;transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8ecae6"/><stop offset="1" stop-color="#ffe3b0"/></linearGradient>
+<defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a9bdc"/><stop offset="1" stop-color="#bde6ff"/></linearGradient>
 <clipPath id="kaca"><rect x="50" y="60" width="250" height="200"/></clipPath></defs>
-<rect width="800" height="450" rx="14" fill="#c9b8a6"/>
+<rect width="800" height="450" rx="14" fill="#d5c8b5"/>
 <g clip-path="url(#kaca)"><rect x="50" y="60" width="250" height="200" fill="url(#langit)"/>
-<circle cx="100" cy="190" r="24" fill="#ffd166"/><g class="awan" fill="#fff" opacity=".85"><ellipse cx="110" cy="120" rx="34" ry="13"/><ellipse cx="132" cy="110" rx="22" ry="15"/></g>
+<circle cx="180" cy="100" r="24" fill="#fff3a0"/><g class="awan" fill="#fff" opacity=".85"><ellipse cx="110" cy="120" rx="34" ry="13"/><ellipse cx="132" cy="110" rx="22" ry="15"/></g>
 <path d="M50 260V225q50-35 100-8t80-12 70 15v40z" fill="#3f7d4e"/></g>
 <path d="M50 60h250v200H50zM175 60v200M50 160h250" fill="none" stroke="#6b4f3a" stroke-width="9"/>
 <rect x="38" y="262" width="274" height="12" fill="#6b4f3a"/>
